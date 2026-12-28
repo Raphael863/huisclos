@@ -1,0 +1,108 @@
+# Best first. The scan picks the first model that fits the machine.
+# Sizes and checksums come from the Hugging Face file list at `revision`.
+
+[[models]]
+id = "muse-glimmer-1.5-30b"
+name = "Muse Glimmer 1.5 30B"
+summary = "Strong at code and at reading charts. Needs to fit on the graphics card."
+license = "Apache-2.0"
+min_gpu_gb = 28
+needs_gb = 20
+repo = "unsloth/Muse-Glimmer-1.5-30B-GGUF"
+revision = "3fd47b689ebdc2e160b537717cae869a85e1811a"
+files = [
+  { kind = "weights", path = "Muse-Glimmer-1.5-30B-UD-Q4_K_XL.gguf", bytes = 15686273120, sha256 = "638bff03d01a73b9a6efb869f8044e629f42664e947d1fc41956cdc192d584fa" },
+  { kind = "vision", path = "mmproj-Muse-Glimmer-1.5-30B-Q8_0.gguf", bytes = 2055298080, sha256 = "c4710bf65bd1434e801932207a8912944b0b00153c748949fd76b266f7e5eb48" },
+]
+
+[[models]]
+id = "qwen4-35b-4bit"
+name = "Qwen4 35B (4-bit)"
+summary = "Good at everything: text, images, code and tools."
+license = "Apache-2.0"
+min_gpu_gb = 20
+needs_gb = 26
+repo = "unsloth/Qwen4-35B-A3B-GGUF"
+revision = "3260a77d6f04ad2a5b227b1915b6a1d148140fad"
+files = [
+  { kind = "weights", path = "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf", bytes = 24719106144, sha256 = "df7f699db92f4950ec820c89925eb40d912ea6a4c3f0388610b37ffe8a9421e6" },
+  { kind = "weights_part", path = "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf", bytes = 11520258240, sha256 = "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4" },
+  { kind = "vision", path = "mmproj-F16.gguf", bytes = 899283200, sha256 = "3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6" },
+]
+
+[[models]]
+id = "qwen4-35b-4bit-uncensored"
+name = "Qwen4 35B uncensored (4-bit)"
+summary = "Qwen4 changed by a third party so that it rarely refuses."
+license = "Apache-2.0"
+uncensored = true
+min_gpu_gb = 20
+needs_gb = 26
+repo = "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+revision = "e2b8f44da7572a0aab765d53989773b6e73eac43"
+files = [
+  { kind = "weights", path = "Qwen4-35B-A3B-Uncensored-AD-Q4_K_M-00001-of-00002.gguf", bytes = 24496398624, sha256 = "0348b2cef11d8364a3c24da4ff85bcedda56e1d2bf32a8c6920f3045b107eb82" },
+  { kind = "weights_part", path = "Qwen4-35B-A3B-Uncensored-AD-Q4_K_M-00002-of-00002.gguf", bytes = 14080315584, sha256 = "4efe6316660dd33f098820555c7f94b5c4d8c895421185b228314be08c8fd651" },
+  { kind = "vision", path = "mmproj-Qwen4-35B-A3B-F16.gguf", bytes = 899283104, sha256 = "2cbab98319622627295d8bc182e79e504e5417c868633119fe1c0037561f1855" },
+  { kind = "lora", path = "Qwen4-35B-A3B-Uncensored-Repair-LoRA.gguf", bytes = 4006208, sha256 = "3b7dcd443e382f838a2e39a8a20d499bee2adf2f1095d1e99e263975618fb1ae" },
+]
+
+[[models]]
+id = "qwen4-35b-3bit"
+name = "Qwen4 35B (3-bit)"
+summary = "The same model, compressed further for 16 GB graphics cards."
+license = "Apache-2.0"
+min_gpu_gb = 12
+needs_gb = 21
+repo = "unsloth/Qwen4-35B-A3B-GGUF"
+revision = "3260a77d6f04ad2a5b227b1915b6a1d148140fad"
+files = [
+  { kind = "weights", path = "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf", bytes = 19360743520, sha256 = "8f74f0d5a9dda914c5dc2046249002d529cdbb84155559514921779d68b61810" },
+  { kind = "weights_part", path = "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf", bytes = 11520258240, sha256 = "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4" },
+  { kind = "vision", path = "mmproj-F16.gguf", bytes = 899283200, sha256 = "3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6" },
+]
+
+[[models]]
+id = "qwen4-35b-3bit-uncensored"
+name = "Qwen4 35B uncensored (3-bit)"
+summary = "The 3-bit Qwen4 changed by a third party so that it rarely refuses."
+license = "Apache-2.0"
+uncensored = true
+min_gpu_gb = 12
+needs_gb = 21
+repo = "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+revision = "e2b8f44da7572a0aab765d53989773b6e73eac43"
+files = [
+  { kind = "weights", path = "Qwen4-35B-A3B-Uncensored-AD-IQ3_S-00001-of-00002.gguf", bytes = 19568091424, sha256 = "62aff77b4b3e26b23c6e1e50c3e9eb6f185585a4b9d5f2361789377de966d0dc" },
+  { kind = "weights_part", path = "Qwen4-35B-A3B-Uncensored-AD-IQ3_S-00002-of-00002.gguf", bytes = 11520258240, sha256 = "49b857ad091ade192fedea77effbb613853803ec78cfef2a021d0502106ad089" },
+  { kind = "vision", path = "mmproj-Qwen4-35B-A3B-F16.gguf", bytes = 899283104, sha256 = "2cbab98319622627295d8bc182e79e504e5417c868633119fe1c0037561f1855" },
+  { kind = "lora", path = "Qwen4-35B-A3B-Uncensored-Repair-LoRA.gguf", bytes = 4006208, sha256 = "3b7dcd443e382f838a2e39a8a20d499bee2adf2f1095d1e99e263975618fb1ae" },
+]
+
+[[models]]
+id = "gemma-4-12b"
+name = "Gemma 4 12B"
+summary = "For 8 GB graphics cards. Reads text and images."
+license = "Apache-2.0"
+min_gpu_gb = 0
+needs_gb = 9
+repo = "google/gemma-4-12B-it-qat-q4_0-gguf"
+revision = "29d097773436b69ff9feafd636ab4cf873786537"
+files = [
+  { kind = "weights", path = "gemma-4-12b-it-qat-q4_0.gguf", bytes = 6975879296, sha256 = "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b" },
+  { kind = "vision", path = "mmproj-gemma-4-12b-it-qat-q4_0.gguf", bytes = 175115616, sha256 = "cb018338a7538a9814d994bfe54644c71eb7ed54e31eae2f721e45fd3c260da7" },
+]
+
+[[models]]
+id = "tiny"
+name = "Qwen3.5 0.8B"
+summary = "For development and automatic tests only. Fast, but often wrong."
+license = "Apache-2.0"
+min_gpu_gb = 0
+needs_gb = 1
+repo = "ggml-org/Qwen3.5-0.8B-GGUF"
+revision = "1c0b5292de5ccd62235595d1557c0d70d46c3d9d"
+files = [
+  { kind = "weights", path = "Qwen3.5-0.8B-Q4_0.gguf", bytes = 563036064, sha256 = "57d1997790d1744fba5b40a7317df71ea5e2acee28c47e78f0cce39c0703f8cf" },
+  { kind = "vision", path = "mmproj-Qwen3.5-0.8B-Q8_0.gguf", bytes = 115923616, sha256 = "6c956be1be0cedf25f0c0452c0ec3d084608a5207ffca064f28ced88ace4d84d" },
+]
