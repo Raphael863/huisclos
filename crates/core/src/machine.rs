@@ -1,7 +1,7 @@
 /// What the hardware scan found. Sizes are in bytes.
 #[derive(Debug, Clone)]
 pub struct Machine {
-    pub os: String,
+    pub os:String,
     pub cpu: String,
     pub cpu_cores: usize,
     pub memory_total: u64,
