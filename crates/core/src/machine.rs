@@ -57,7 +57,7 @@ mod tests {
 
     #[test]
     fn has_no_graphics_memory_without_a_card() {
-        assert_eq!(machine(vec![]).gpu_memory(), 0)
+        assert_eq!(machine(vec![]).gpu_memory(), 0);
     }
 
     #[test]
