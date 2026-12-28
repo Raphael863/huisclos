@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Checks your changes on this computer. Run it before every push.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+cargo fmt --all --check
+cargo clippy --all-targets -- --deny warnings
+cargo test
